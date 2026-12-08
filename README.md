@@ -19,7 +19,7 @@ Building practical, user-focused web applications with modern technologies.
 - 💻 Focused on **MERN stack and full-stack web development**.
 - 🧩 Interested in responsive interfaces, REST APIs, and database-backed applications.
 - 🌱 Currently strengthening my React, backend development, Java, and problem-solving skills.
-- 🤝 Open to learning, collaborating, and contributing to meaningful projects.
+- 🤝 Open to learning, collaborating, and contributing to meaningful projects
 
 <br clear="right"/>
 
