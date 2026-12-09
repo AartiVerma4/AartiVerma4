@@ -13,7 +13,7 @@ Building practical, user-focused web applications with modern technologies.
 
 <img align="right" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="230" alt="Animated cat typing on a laptop" />
 
-## 👩‍💻 About Me
+## 👩‍💻 About M
 
 - 🎓 5th-year B.Tech + M.Tech (IT) student at **IIPS, DAVV**.
 - 💻 Focused on **MERN stack and full-stack web development**.
