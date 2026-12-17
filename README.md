@@ -1,6 +1,6 @@
 
 
-# Hi, I'm Aarti Verm 👋
+# Hi, I'm Aarti Verma 👋
 
 ### MERN Stack Developer | Full-Stack Web Developer
 
