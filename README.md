@@ -4,7 +4,7 @@
 
 ### MERN Stack Developer | Full-Stack Web Developer
 
-Building practical, user-focused web applications with modern technologies.
+Building practical, user-focused web applications with modern technologies
 
 [![GitHub](https://img.shields.io/badge/GitHub-AartiVerma4-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AartiVerma4)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aarti-verma-627983267/)
